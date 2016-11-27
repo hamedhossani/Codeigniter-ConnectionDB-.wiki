@@ -12,4 +12,4 @@ $items=$ci->connection_db->select('tbl_products_spectial', $where);
 
 
 ------------------------------------------
-contact with me +hamed.hossani@gmail.com
+contact with me hamed.hossani@gmail.com
