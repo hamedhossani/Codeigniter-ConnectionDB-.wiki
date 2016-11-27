@@ -1,0 +1,13 @@
+Welcome to the *Codeigniter-ConnectionDB-* wiki!
+How it Work:
+
+[source,codeigniter]
+$ci=get_instance();
+$ci->load->library('connection_db');
+$where=array('product_id'=>19);
+$items=$ci->connection_db->select('tbl_products_spectial', $where);
+[source,codeigniter]
+
+
+------------------------------------------
+contact with me hamed.hossani@gmail.com
