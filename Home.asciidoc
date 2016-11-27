@@ -6,7 +6,7 @@ $ci=get_instance();
 $ci->load->library('connection_db');
 $where=array('product_id'=>19);
 $items=$ci->connection_db->select('tbl_products_spectial', $where);
-[source,codeigniter]
+[source]
 
 
 ------------------------------------------
